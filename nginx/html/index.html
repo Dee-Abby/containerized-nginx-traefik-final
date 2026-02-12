@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Containerized NGINX + Traefik Project</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+        }
+        header {
+            text-align: center;
+            padding: 80px 20px;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .card {
+            background: #334155;
+            padding: 25px;
+            border-radius: 12px;
+            width: 280px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+        .card h3 {
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #0f172a;
+            font-size: 0.9rem;
+        }
+        .badge {
+            display: inline-block;
+            background: #22c55e;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Containerized NGINX Behind Traefik</h1>
+    <p>
+        A production-grade reverse proxy architecture built using Docker Compose.
+        Demonstrates secure routing, HTTPS termination, service isolation, and
+        automatic service discovery.
+    </p>
+    <div class="badge">B.Tech Project – DevOps Architecture</div>
+</header>
+
+<section class="section">
+    <h2>Core Features</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Secure Routing</h3>
+            <p>Traefik dynamically routes traffic using host-based rules.</p>
+        </div>
+        <div class="card">
+            <h3>HTTPS Termination</h3>
+            <p>Centralized TLS handling with ACME support for production.</p>
+        </div>
+        <div class="card">
+            <h3>Service Isolation</h3>
+            <p>Containers communicate over internal Docker networks only.</p>
+        </div>
+        <div class="card">
+            <h3>Auto Discovery</h3>
+            <p>Traefik automatically detects new Docker services in real-time.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Architecture Flow</h2>
+    <p>
+        Client → Traefik (Reverse Proxy) → Docker Network → NGINX Web Server → Response
+    </p>
+</section>
+
+<footer>
+    Designed & Implemented as Part of B.Tech Final Year Project
+</footer>
+
+</body>
+</html>
