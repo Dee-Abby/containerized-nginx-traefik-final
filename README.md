@@ -1,6 +1,6 @@
 # 🚀 Containerized NGINX Behind Traefik
 
-## B.Tech Final Year Project
+<!-- ## B.Tech Final Year Project -->
 
 A production-grade reverse proxy architecture built using **Docker Compose**, featuring:
 
